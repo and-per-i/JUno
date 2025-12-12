@@ -1,29 +1,29 @@
 # JUno - JavaFX UNO Card Game
 
-**JUno** è un'implementazione desktop del classico gioco di carte UNO, realizzata interamente in **Java** utilizzando la libreria grafica **JavaFX**.
+**JUno** is a desktop implementation of the classic UNO card game, built entirely in **Java** using the **JavaFX** graphics library.
 
-Questo progetto è stato sviluppato come esercizio di programmazione,focalizzandosi sulla gestione degli eventi, la programmazione orientata agli oggetti (OOP) e la logica di gioco.
+This project was developed as a programming exercise, focusing on event handling, Object-Oriented Programming (OOP), and game logic.
 
-## 📸 Anteprima
+## 📸 Preview
 
-## 🚀 Caratteristiche
-* **Interfaccia Grafica (GUI):** Costruita con JavaFX e stilizzata tramite CSS (`application.css`).
-* **Componenti Custom:** Utilizzo di classi personalizzate come `CartaBottone` per rappresentare le carte interattive.
-* **Logica MVC:** Separazione tra la logica del gioco e la visualizzazione (`FinestraView`).
-* **Regole Ufficiali:** Implementazione delle meccaniche di base di UNO.
+## 🚀 Features
+* **Graphical User Interface (GUI):** Built with JavaFX and styled via CSS (`application.css`).
+* **Custom Components:** Use of custom classes like `CartaBottone` to represent interactive cards.
+* **MVC Logic:** Separation between game logic and visualization (`FinestraView`).
+* **Official Rules:** Implementation of basic UNO mechanics.
 
-## 🛠️ Tecnologie
-* **Linguaggio:** Java
+## 🛠️ Technologies
+* **Language:** Java
 * **GUI Framework:** JavaFX
-* **IDE Originale:** Eclipse
+* **Original IDE:** Eclipse
 
-## 📂 Struttura del Progetto
-* `src/`: Contiene il codice sorgente e i fogli di stile.
-* `docs/`: Contiene la documentazione originale del progetto e i diagrammi UML.
+## 📂 Project Structure
+* `src/`: Contains source code and stylesheets.
+* `docs/`: Contains original project documentation and UML diagrams.
 
-## 📖 Documentazione
-Per dettagli approfonditi sull'architettura e le scelte progettuali, consulta i file nella cartella `docs/`:
-* [Documentazione Progetto](docs/documentazione_progetto.pdf)
-* [Diagramma delle Classi](docs/diagramma.pdf)
+## 📖 Documentation
+For in-depth details on architecture and design choices, consult the files in the `docs/` folder:
+* [Project Documentation](docs/documentazione_progetto.pdf)
+* [Class Diagram](docs/diagramma.pdf)
 
 ---
